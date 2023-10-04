@@ -3,16 +3,15 @@
 <html lang= "en">
    <head>
       <meta charset= "UTF-8">
-      <title>The State of Maryland</title>
       <link rel="stylesheet" href="css/style.css">
    </head>
    <body>
    <header>
    <h1>MARYLAND</h1>
       <nav>
-        <a href="index.html">Things To Do</a> &nbsp
-        <a href="index.html">Places To Visit</a> &nbsp
-        <a href="index.html">Maryland Cities</a> &nbsp
+        <a href="index.html">Things To Do</a>
+        <a href="index.html">Places To Visit</a> 
+        <a href="index.html">Maryland Cities</a> 
       </nav>
    </header>
       <main>

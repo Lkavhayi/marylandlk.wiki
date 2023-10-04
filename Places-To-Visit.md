@@ -2,7 +2,6 @@
 <html lang= "en"   
   <head>
      <meta charset= "UTF-8">
-     <title>Places To Visit</title>
      <link rel="stysheet" href="css/style.css">
   </head>
   <body>

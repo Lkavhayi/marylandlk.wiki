@@ -13,7 +13,7 @@
         <a href="index.html">Places To Visit</a> 
         <a href="index.html">Maryland Cities</a> 
       </nav>
-   </header>
+   </header> <br>
       <main>
       <img src="https://unsplash.com/photos/YV4dPipE91U.jpg" alt="Maryland state">
       <p> Maryland is a state that borders Virginia, West Virginia, Washington D.C and Pennysylvania. Maryland was named after Queen Henrietta Maria of England. It is found in the Mid-atlantic region of the United States. The governor of Maryland is Wes Moore of the Democratic Party. Baltimore is the largest city in the state of Maryland. The capital city of Maryland is Annapolis. The largest county in Maryland is Montgomery County.
